@@ -1,0 +1,29 @@
+# FinPulse — персональный трекер финансов
+
+Android-приложение на Kotlin + Jetpack Compose.
+
+## Функции
+- Учёт доходов и расходов (форма добавления)
+- Счета и категории
+- Бюджеты с прогресс-барами
+- Аналитика: круговая диаграмма расходов по категориям
+- Сохранение операций в Room (SQLite)
+- 5 вкладок: Главная, Операции, Бюджеты, Аналитика, Настройки
+
+## Технологии
+- Kotlin, Jetpack Compose, Material 3
+- Navigation Compose
+- Room + KSP
+- Coroutines / Flow
+
+## Структура
+- `model` — модели предметной области
+- `data` — Room: `TransactionEntity`, `TransactionDao`, `AppDatabase`, `InMemoryStore`
+- `ui.screens` — экраны
+- `ui.navigation` — нижняя навигация
+- `ui.theme` — тема
+
+## Запуск
+1. Открыть проект в Android Studio.
+2. Дождаться Gradle Sync.
+3. Нажать ▶ Run на устройстве/эмуляторе (API 26+).
